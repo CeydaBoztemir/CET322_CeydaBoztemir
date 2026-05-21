@@ -11,7 +11,7 @@ namespace WebAppCoreMVCCodeFirst._24._03._2023_22.Models
         public string StudentdsName { get; set; }
         public string StudentdsSurname { get; set; }
         public string EMail { get; set; }
-        public Department DepartmentID { get; set;}
+        public Department DepartmentID { get; set; }
 
     }
 }
